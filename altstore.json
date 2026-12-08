@@ -13,6 +13,15 @@
       "tintColor": "#F7A1B0",
       "versions": [
         {
+          "version": "3.0.16",
+          "buildVersion": "116",
+          "date": "2026-12-08T16:48:04Z",
+          "localizedDescription": "Dynamic Island buttons: use app links (peach://remote|peach|reload) instead of intents",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.16/PeachApp.ipa",
+          "size": 252465,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.15",
           "buildVersion": "115",
           "date": "2026-12-08T16:47:47Z",
