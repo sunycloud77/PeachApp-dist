@@ -1,0 +1,32 @@
+{
+  "name": "Peach",
+  "identifier": "local.peach.source",
+  "iconURL": "https://raw.githubusercontent.com/sunycloud77/PeachApp-dist/main/icon.png",
+  "tintColor": "#F7A1B0",
+  "apps": [
+    {
+      "name": "Peach",
+      "bundleIdentifier": "local.peach.viewer",
+      "developerName": "me",
+      "localizedDescription": "遠端桌面＋Peach（自用）",
+      "iconURL": "https://raw.githubusercontent.com/sunycloud77/PeachApp-dist/main/icon.png",
+      "tintColor": "#F7A1B0",
+      "versions": [
+        {
+          "version": "3.0.14",
+          "buildVersion": "114",
+          "date": "2026-12-08T16:41:53Z",
+          "localizedDescription": "Publish builds to public PeachApp-dist as an AltStore source (like LW Remote)",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.14/PeachApp.ipa",
+          "size": 253553,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ],
+  "news": []
+}
