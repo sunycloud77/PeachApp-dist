@@ -13,6 +13,15 @@
       "tintColor": "#F7A1B0",
       "versions": [
         {
+          "version": "3.0.15",
+          "buildVersion": "115",
+          "date": "2026-12-08T16:47:47Z",
+          "localizedDescription": "Local publisher: push finished builds to the AltStore source from the user's PC",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.15/PeachApp.ipa",
+          "size": 253558,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.14",
           "buildVersion": "114",
           "date": "2026-12-08T16:41:53Z",
