@@ -13,6 +13,15 @@
       "tintColor": "#F7A1B0",
       "versions": [
         {
+          "version": "3.0.17",
+          "buildVersion": "117",
+          "date": "2026-12-11T07:43:29Z",
+          "localizedDescription": "Remote tab: extend web view under status bar and home indicator",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.17/PeachApp.ipa",
+          "size": 252470,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.16",
           "buildVersion": "116",
           "date": "2026-12-08T16:48:04Z",
