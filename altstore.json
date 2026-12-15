@@ -13,6 +13,15 @@
       "tintColor": "#F7A1B0",
       "versions": [
         {
+          "version": "3.0.20",
+          "buildVersion": "120",
+          "date": "2026-12-15T13:33:21Z",
+          "localizedDescription": "AI usage widget: rings, energy bar, medium and lock-screen sizes",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.20/PeachApp.ipa",
+          "size": 361942,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.19",
           "buildVersion": "119",
           "date": "2026-12-15T07:42:42Z",
