@@ -13,6 +13,15 @@
       "tintColor": "#F7A1B0",
       "versions": [
         {
+          "version": "3.0.23",
+          "buildVersion": "123",
+          "date": "2026-12-16T00:05:23Z",
+          "localizedDescription": "AI usage widget: large size and three accounts in medium",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.23/PeachApp.ipa",
+          "size": 446701,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.21",
           "buildVersion": "121",
           "date": "2026-12-15T14:59:11Z",
