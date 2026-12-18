@@ -13,6 +13,15 @@
       "tintColor": "#F7A1B0",
       "versions": [
         {
+          "version": "3.0.31",
+          "buildVersion": "131",
+          "date": "2026-12-18T23:32:50Z",
+          "localizedDescription": "Hide the iOS status bar; tell Peach OS the whole screen is the window",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.31/PeachApp.ipa",
+          "size": 475157,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.30",
           "buildVersion": "130",
           "date": "2026-12-17T06:53:28Z",
@@ -91,15 +100,6 @@
           "localizedDescription": "AI usage widget: fall back to The One with a widget access key",
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.21/PeachApp.ipa",
           "size": 364931,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.20",
-          "buildVersion": "120",
-          "date": "2026-12-15T13:33:21Z",
-          "localizedDescription": "AI usage widget: rings, energy bar, medium and lock-screen sizes",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.20/PeachApp.ipa",
-          "size": 361942,
           "minOSVersion": "17.0"
         }
       ],
