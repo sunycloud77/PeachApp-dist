@@ -13,6 +13,15 @@
       "tintColor": "#F7A1B0",
       "versions": [
         {
+          "version": "3.0.33",
+          "buildVersion": "133",
+          "date": "2026-12-23T05:48:29Z",
+          "localizedDescription": "Haptics, Face ID hidden albums, copy to iPhone, videos turn sideways, new icon",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.33/PeachApp.ipa",
+          "size": 2456257,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.32",
           "buildVersion": "132",
           "date": "2026-12-19T02:55:31Z",
@@ -92,20 +101,16 @@
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.24/PeachApp.ipa",
           "size": 445567,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.23",
-          "buildVersion": "123",
-          "date": "2026-12-16T00:05:23Z",
-          "localizedDescription": "AI usage widget: large size and three accounts in medium",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.23/PeachApp.ipa",
-          "size": 446701,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
-        "privacy": {}
+        "privacy": {
+          "NSCameraUsageDescription": "拍照或錄影，上傳到 Peach OS。",
+          "NSFaceIDUsageDescription": "用 Face ID 打開或管理隱藏相簿。",
+          "NSMicrophoneUsageDescription": "錄影時收錄聲音。",
+          "NSPhotoLibraryAddUsageDescription": "把圖片存到 iPhone 的照片。"
+        }
       }
     }
   ],
