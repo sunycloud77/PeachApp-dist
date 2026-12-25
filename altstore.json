@@ -13,6 +13,15 @@
       "tintColor": "#F7A1B0",
       "versions": [
         {
+          "version": "3.0.34.1",
+          "buildVersion": "134.1",
+          "date": "2026-12-25T13:20:50Z",
+          "localizedDescription": "看完影片會自己轉回直的；聲音不再一直開開關關；按音量鍵叫出聲音面板；網頁會自己試 120Hz",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.1/PeachApp.ipa",
+          "size": 2473502,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.34",
           "buildVersion": "134",
           "date": "2026-12-23T19:58:28Z",
@@ -91,15 +100,6 @@
           "localizedDescription": "Let Peach OS audio mix with other apps",
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.26/PeachApp.ipa",
           "size": 465979,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.25",
-          "buildVersion": "125",
-          "date": "2026-12-16T03:42:29Z",
-          "localizedDescription": "AI usage widget v2: bigger rings with full details",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.25/PeachApp.ipa",
-          "size": 464886,
           "minOSVersion": "17.0"
         }
       ],
