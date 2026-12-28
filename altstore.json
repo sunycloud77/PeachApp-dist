@@ -13,6 +13,15 @@
       "tintColor": "#F7A1B0",
       "versions": [
         {
+          "version": "3.0.34.3",
+          "buildVersion": "134.3",
+          "date": "2026-12-28T23:38:51Z",
+          "localizedDescription": "新增手機自己的瀏覽器（試用）：從動態島的「瀏覽器」打開，可以把影片抓到手機或存到 pCloud，也能把網頁上的影片排成播放清單",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.3/PeachApp.ipa",
+          "size": 2946720,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.34.2",
           "buildVersion": "134.2",
           "date": "2026-12-25T14:18:38Z",
@@ -91,15 +100,6 @@
           "localizedDescription": "Keep Peach OS silent until the app reports other audio",
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.28/PeachApp.ipa",
           "size": 467020,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.27",
-          "buildVersion": "127",
-          "date": "2026-12-16T03:58:57Z",
-          "localizedDescription": "Mute Peach OS while another app plays audio",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.27/PeachApp.ipa",
-          "size": 467013,
           "minOSVersion": "17.0"
         }
       ],
