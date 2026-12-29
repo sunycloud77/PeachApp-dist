@@ -13,6 +13,15 @@
       "tintColor": "#B9C6D3",
       "versions": [
         {
+          "version": "3.0.34.10",
+          "buildVersion": "134.10",
+          "date": "2026-12-29T09:53:57Z",
+          "localizedDescription": "一次選很多部，排隊在背景下載；修正影片中途換格式就下載失敗",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.10/PeachApp.ipa",
+          "size": 4087878,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.34.9",
           "buildVersion": "134.9",
           "date": "2026-12-29T08:40:35Z",
@@ -91,15 +100,6 @@
           "localizedDescription": "看完影片會自己轉回直的；聲音不再一直開開關關；按音量鍵叫出聲音面板；網頁會自己試 120Hz",
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.1/PeachApp.ipa",
           "size": 2473502,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.34",
-          "buildVersion": "134",
-          "date": "2026-12-23T19:58:28Z",
-          "localizedDescription": "Touch the Dynamic Island in Peach to go back to the home screen",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34/PeachApp.ipa",
-          "size": 2468538,
           "minOSVersion": "17.0"
         }
       ],
