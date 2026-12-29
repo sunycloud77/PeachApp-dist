@@ -13,6 +13,15 @@
       "tintColor": "#B9C6D3",
       "versions": [
         {
+          "version": "3.0.34.12",
+          "buildVersion": "134.12",
+          "date": "2026-12-29T13:39:42Z",
+          "localizedDescription": "影片頁的類型、系列、發行商變成可以點的框框，點了就找同標籤的影片，也能到網站找更多、存成頻道",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.12/PeachApp.ipa",
+          "size": 4338824,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.34.11",
           "buildVersion": "134.11",
           "date": "2026-12-29T11:15:07Z",
@@ -91,15 +100,6 @@
           "localizedDescription": "新增手機自己的瀏覽器（試用）：從動態島的「瀏覽器」打開，可以把影片抓到手機或存到 pCloud，也能把網頁上的影片排成播放清單",
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.3/PeachApp.ipa",
           "size": 2946720,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.34.2",
-          "buildVersion": "134.2",
-          "date": "2026-12-25T14:18:38Z",
-          "localizedDescription": "每個分頁都會自己試 120Hz；看完影片會自己轉回直的；聲音不再一直開開關關；按音量鍵叫出聲音面板",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.2/PeachApp.ipa",
-          "size": 2474579,
           "minOSVersion": "17.0"
         }
       ],
