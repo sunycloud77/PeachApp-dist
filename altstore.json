@@ -13,6 +13,15 @@
       "tintColor": "#B9C6D3",
       "versions": [
         {
+          "version": "3.0.34.9",
+          "buildVersion": "134.9",
+          "date": "2026-12-29T08:40:35Z",
+          "localizedDescription": "手機影片可以多選、改名、排序、分類；新增電腦管理（同一個 Wi‑Fi 用瀏覽器，或接線）；新增傳輸畫面，離開 Peach 會繼續傳，進度在動態島",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.9/PeachApp.ipa",
+          "size": 3940722,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.34.8",
           "buildVersion": "134.8",
           "date": "2026-12-29T07:18:52Z",
@@ -92,15 +101,6 @@
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34/PeachApp.ipa",
           "size": 2468538,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.33",
-          "buildVersion": "133",
-          "date": "2026-12-23T05:48:29Z",
-          "localizedDescription": "Haptics, Face ID hidden albums, copy to iPhone, videos turn sideways, new icon",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.33/PeachApp.ipa",
-          "size": 2456257,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
@@ -108,6 +108,7 @@
         "privacy": {
           "NSCameraUsageDescription": "拍照或錄影，上傳到 Peach OS。",
           "NSFaceIDUsageDescription": "用 Face ID 打開或管理隱藏相簿。",
+          "NSLocalNetworkUsageDescription": "讓同一個 Wi‑Fi 的電腦管理手機裡的影片。",
           "NSMicrophoneUsageDescription": "錄影時收錄聲音。",
           "NSPhotoLibraryAddUsageDescription": "把圖片存到 iPhone 的照片。"
         }
