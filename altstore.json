@@ -1,16 +1,16 @@
 {
   "name": "Peach",
   "identifier": "local.peach.source",
-  "iconURL": "https://raw.githubusercontent.com/sunycloud77/PeachApp-dist/main/icon.png",
-  "tintColor": "#F7A1B0",
+  "iconURL": "https://raw.githubusercontent.com/sunycloud77/PeachApp-dist/main/icon-glass.png",
+  "tintColor": "#B9C6D3",
   "apps": [
     {
       "name": "Peach",
       "bundleIdentifier": "local.peach.viewer",
       "developerName": "me",
       "localizedDescription": "遠端桌面＋Peach（自用）",
-      "iconURL": "https://raw.githubusercontent.com/sunycloud77/PeachApp-dist/main/icon.png",
-      "tintColor": "#F7A1B0",
+      "iconURL": "https://raw.githubusercontent.com/sunycloud77/PeachApp-dist/main/icon-glass.png",
+      "tintColor": "#B9C6D3",
       "versions": [
         {
           "version": "3.0.34.6",
