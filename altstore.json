@@ -13,6 +13,15 @@
       "tintColor": "#B9C6D3",
       "versions": [
         {
+          "version": "3.0.34.8",
+          "buildVersion": "134.8",
+          "date": "2026-12-29T07:18:52Z",
+          "localizedDescription": "修正「無碼」沒有顯示：更新後在動態往下拉一次，舊影片會補上標籤；縮圖裡畫的字也讀得到",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.8/PeachApp.ipa",
+          "size": 3634723,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.34.7",
           "buildVersion": "134.7",
           "date": "2026-12-29T04:27:42Z",
@@ -91,15 +100,6 @@
           "localizedDescription": "Haptics, Face ID hidden albums, copy to iPhone, videos turn sideways, new icon",
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.33/PeachApp.ipa",
           "size": 2456257,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.32",
-          "buildVersion": "132",
-          "date": "2026-12-19T02:55:31Z",
-          "localizedDescription": "Show time/signal/battery only on the Peach OS home screen",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.32/PeachApp.ipa",
-          "size": 476912,
           "minOSVersion": "17.0"
         }
       ],
