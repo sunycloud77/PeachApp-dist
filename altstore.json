@@ -13,6 +13,15 @@
       "tintColor": "#B9C6D3",
       "versions": [
         {
+          "version": "3.0.34.20",
+          "buildVersion": "134.20",
+          "date": "2026-12-30T19:36:54Z",
+          "localizedDescription": "瀏覽器右下角選單分成「頻道」和「我的最愛」，可以整理、改名、刪除；下載會自己抓網頁上的片名；擋廣告加強，漏掉的可以用「點掉廣告」點掉",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.20/PeachApp.ipa",
+          "size": 16938879,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.34.19",
           "buildVersion": "134.19",
           "date": "2026-12-30T14:48:05Z",
@@ -91,15 +100,6 @@
           "localizedDescription": "pCloud 那份改由電腦自己抓，手機不用上傳；電腦抓好的可以再抓回手機",
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.11/PeachApp.ipa",
           "size": 4190807,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.34.10",
-          "buildVersion": "134.10",
-          "date": "2026-12-29T09:53:57Z",
-          "localizedDescription": "一次選很多部，排隊在背景下載；修正影片中途換格式就下載失敗",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.10/PeachApp.ipa",
-          "size": 4087878,
           "minOSVersion": "17.0"
         }
       ],
