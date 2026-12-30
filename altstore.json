@@ -13,6 +13,15 @@
       "tintColor": "#B9C6D3",
       "versions": [
         {
+          "version": "3.0.34.17",
+          "buildVersion": "134.17",
+          "date": "2026-12-30T13:32:41Z",
+          "localizedDescription": "iPhone 桌面的 AI 用量小工具重新設計：只留圓圈更清爽，桌面選「透明」外觀時看得到桌布也保留綠黃紅，換面更快",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.17/PeachApp.ipa",
+          "size": 16815327,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.34.16",
           "buildVersion": "134.16",
           "date": "2026-12-30T13:05:58Z",
@@ -91,15 +100,6 @@
           "localizedDescription": "修正「無碼」沒有顯示：更新後在動態往下拉一次，舊影片會補上標籤；縮圖裡畫的字也讀得到",
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.8/PeachApp.ipa",
           "size": 3634723,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.34.7",
-          "buildVersion": "134.7",
-          "date": "2026-12-29T04:27:42Z",
-          "localizedDescription": "新增我的最愛、播放列表、智能分類和同類型推薦；清單改成手動或拉到底刷新；旋轉、下載、喇叭放到影片上；每次打開都從靜音開始；離開 App 就清掉快取",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.7/PeachApp.ipa",
-          "size": 3621492,
           "minOSVersion": "17.0"
         }
       ],
