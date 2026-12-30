@@ -13,6 +13,15 @@
       "tintColor": "#B9C6D3",
       "versions": [
         {
+          "version": "3.0.34.14",
+          "buildVersion": "134.14",
+          "date": "2026-12-30T08:50:15Z",
+          "localizedDescription": "手機資料可以加密備份到你的 pCloud、一鍵還原；電腦的漫畫紀錄、最愛和登入可以搬到手機；紳士漫畫改用網頁登入",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.14/PeachApp.ipa",
+          "size": 16755851,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.34.13",
           "buildVersion": "134.13",
           "date": "2026-12-30T07:50:24Z",
@@ -92,22 +101,13 @@
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.5/PeachApp.ipa",
           "size": 3197802,
           "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.34.4",
-          "buildVersion": "134.4",
-          "date": "2026-12-29T02:07:07Z",
-          "localizedDescription": "主畫面直接放進 App，電腦關著也能打開；瀏覽器圖示改開手機自己的瀏覽器；影片改用 iPhone 播放器",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.4/PeachApp.ipa",
-          "size": 3056515,
-          "minOSVersion": "17.0"
         }
       ],
       "appPermissions": {
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "拍照或錄影，上傳到 Peach OS。",
-          "NSFaceIDUsageDescription": "用 Face ID 打開漫畫，或打開和管理隱藏相簿。",
+          "NSFaceIDUsageDescription": "用 Face ID 打開或管理隱藏相簿。",
           "NSLocalNetworkUsageDescription": "讓同一個 Wi‑Fi 的電腦管理手機裡的影片。",
           "NSMicrophoneUsageDescription": "錄影時收錄聲音。",
           "NSPhotoLibraryAddUsageDescription": "把圖片存到 iPhone 的照片。"
