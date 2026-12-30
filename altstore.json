@@ -107,7 +107,7 @@
         "entitlements": [],
         "privacy": {
           "NSCameraUsageDescription": "拍照或錄影，上傳到 Peach OS。",
-          "NSFaceIDUsageDescription": "用 Face ID 打開或管理隱藏相簿。",
+          "NSFaceIDUsageDescription": "用 Face ID 打開漫畫，或打開和管理隱藏相簿。",
           "NSLocalNetworkUsageDescription": "讓同一個 Wi‑Fi 的電腦管理手機裡的影片。",
           "NSMicrophoneUsageDescription": "錄影時收錄聲音。",
           "NSPhotoLibraryAddUsageDescription": "把圖片存到 iPhone 的照片。"
