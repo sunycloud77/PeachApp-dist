@@ -13,6 +13,15 @@
       "tintColor": "#B9C6D3",
       "versions": [
         {
+          "version": "3.0.34.19",
+          "buildVersion": "134.19",
+          "date": "2026-12-30T14:48:05Z",
+          "localizedDescription": "AI 用量小工具的透明背景可以在桌面上自己對齊（翻面後按四向箭頭）；刷新按鈕會先顯示讀取中再顯示結果。更新後請重選一次桌面截圖",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.19/PeachApp.ipa",
+          "size": 16867310,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.34.18",
           "buildVersion": "134.18",
           "date": "2026-12-30T13:56:38Z",
@@ -91,15 +100,6 @@
           "localizedDescription": "一次選很多部，排隊在背景下載；修正影片中途換格式就下載失敗",
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.10/PeachApp.ipa",
           "size": 4087878,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.34.9",
-          "buildVersion": "134.9",
-          "date": "2026-12-29T08:40:35Z",
-          "localizedDescription": "手機影片可以多選、改名、排序、分類；新增電腦管理（同一個 Wi‑Fi 用瀏覽器，或接線）；新增傳輸畫面，離開 Peach 會繼續傳，進度在動態島",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.9/PeachApp.ipa",
-          "size": 3940722,
           "minOSVersion": "17.0"
         }
       ],
