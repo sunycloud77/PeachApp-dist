@@ -13,6 +13,15 @@
       "tintColor": "#B9C6D3",
       "versions": [
         {
+          "version": "3.0.34.22",
+          "buildVersion": "134.22",
+          "date": "2026-12-31T12:02:51Z",
+          "localizedDescription": "可以問 Siri「Peach 用量」，不用打開 App 就唸給你聽；AI 用量小工具正面按哪裡都會同步，外框變色表示好了沒，翻面改按右上角的小時鐘",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.22/PeachApp.ipa",
+          "size": 16981556,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.34.21",
           "buildVersion": "134.21",
           "date": "2026-12-31T03:08:29Z",
@@ -91,15 +100,6 @@
           "localizedDescription": "新增手機本機漫畫：主畫面點「漫畫」，不用開電腦就能看、下載、離線看",
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.13/PeachApp.ipa",
           "size": 16639148,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.34.12",
-          "buildVersion": "134.12",
-          "date": "2026-12-29T13:39:42Z",
-          "localizedDescription": "影片頁的類型、系列、發行商變成可以點的框框，點了就找同標籤的影片，也能到網站找更多、存成頻道",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.12/PeachApp.ipa",
-          "size": 4338824,
           "minOSVersion": "17.0"
         }
       ],
