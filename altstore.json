@@ -13,6 +13,15 @@
       "tintColor": "#B9C6D3",
       "versions": [
         {
+          "version": "3.0.34.21",
+          "buildVersion": "134.21",
+          "date": "2026-12-31T03:08:29Z",
+          "localizedDescription": "新增「手機存小檔」：電腦先把影片壓小再給手機，約省三分之一空間，pCloud 留原檔；已經下載的也可以換成小檔。你在用 The One 時電腦會先讓開",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.21/PeachApp.ipa",
+          "size": 16957913,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.34.20",
           "buildVersion": "134.20",
           "date": "2026-12-30T19:36:54Z",
@@ -91,15 +100,6 @@
           "localizedDescription": "影片頁的類型、系列、發行商變成可以點的框框，點了就找同標籤的影片，也能到網站找更多、存成頻道",
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.12/PeachApp.ipa",
           "size": 4338824,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.34.11",
-          "buildVersion": "134.11",
-          "date": "2026-12-29T11:15:07Z",
-          "localizedDescription": "pCloud 那份改由電腦自己抓，手機不用上傳；電腦抓好的可以再抓回手機",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.11/PeachApp.ipa",
-          "size": 4190807,
           "minOSVersion": "17.0"
         }
       ],
