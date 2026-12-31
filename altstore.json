@@ -13,6 +13,15 @@
       "tintColor": "#B9C6D3",
       "versions": [
         {
+          "version": "3.0.34.23",
+          "buildVersion": "134.23",
+          "date": "2026-12-31T14:01:54Z",
+          "localizedDescription": "捷徑「唸 AI 用量」改由 Peach 自己唸出聲音，原本的捷徑不用改；另外多一個「取得 AI 用量文字」動作",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.23/PeachApp.ipa",
+          "size": 16992813,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.34.22",
           "buildVersion": "134.22",
           "date": "2026-12-31T12:02:51Z",
@@ -91,15 +100,6 @@
           "localizedDescription": "手機資料可以加密備份到你的 pCloud、一鍵還原；電腦的漫畫紀錄、最愛和登入可以搬到手機；紳士漫畫改用網頁登入",
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.14/PeachApp.ipa",
           "size": 16755851,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.34.13",
-          "buildVersion": "134.13",
-          "date": "2026-12-30T07:50:24Z",
-          "localizedDescription": "新增手機本機漫畫：主畫面點「漫畫」，不用開電腦就能看、下載、離線看",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.13/PeachApp.ipa",
-          "size": 16639148,
           "minOSVersion": "17.0"
         }
       ],
