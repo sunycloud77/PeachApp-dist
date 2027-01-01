@@ -13,6 +13,15 @@
       "tintColor": "#B9C6D3",
       "versions": [
         {
+          "version": "3.0.34.25",
+          "buildVersion": "134.25",
+          "date": "2027-01-01T07:31:03Z",
+          "localizedDescription": "AI 用量小工具：修好按了白框一直亮、沒有結果的問題；現在最多 9 秒一定變綠或變紅",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.25/PeachApp.ipa",
+          "size": 16997705,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.34.24",
           "buildVersion": "134.24",
           "date": "2027-01-01T04:21:14Z",
@@ -91,15 +100,6 @@
           "localizedDescription": "主畫面小工具可以全透明、自由拉大小，AI 用量排滿空間；iPhone 桌面的 AI 用量小工具點一下原地看詳細，綠黃紅色塊更好認，多了本週重置倒數",
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.16/PeachApp.ipa",
           "size": 16805274,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.34.15",
-          "buildVersion": "134.15",
-          "date": "2026-12-30T12:19:18Z",
-          "localizedDescription": "漫畫動圖滑動更順、記憶體用得更少；漫畫設定可選畫面更新率（自動／60／120）和顯示幀數；漫畫登入可自動從電腦帶過來；動態島小工具只在上傳下載時出現",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.15/PeachApp.ipa",
-          "size": 16785849,
           "minOSVersion": "17.0"
         }
       ],
