@@ -13,6 +13,15 @@
       "tintColor": "#B9C6D3",
       "versions": [
         {
+          "version": "3.0.34.24",
+          "buildVersion": "134.24",
+          "date": "2027-01-01T04:21:14Z",
+          "localizedDescription": "AI 用量小工具：按了比較快變綠框；上次沒連上之後再按，外框也會跟著變了",
+          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.24/PeachApp.ipa",
+          "size": 16995767,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "3.0.34.23",
           "buildVersion": "134.23",
           "date": "2026-12-31T14:01:54Z",
@@ -91,15 +100,6 @@
           "localizedDescription": "漫畫動圖滑動更順、記憶體用得更少；漫畫設定可選畫面更新率（自動／60／120）和顯示幀數；漫畫登入可自動從電腦帶過來；動態島小工具只在上傳下載時出現",
           "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.15/PeachApp.ipa",
           "size": 16785849,
-          "minOSVersion": "17.0"
-        },
-        {
-          "version": "3.0.34.14",
-          "buildVersion": "134.14",
-          "date": "2026-12-30T08:50:15Z",
-          "localizedDescription": "手機資料可以加密備份到你的 pCloud、一鍵還原；電腦的漫畫紀錄、最愛和登入可以搬到手機；紳士漫畫改用網頁登入",
-          "downloadURL": "https://github.com/sunycloud77/PeachApp-dist/releases/download/v3.0.34.14/PeachApp.ipa",
-          "size": 16755851,
           "minOSVersion": "17.0"
         }
       ],
